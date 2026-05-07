@@ -1,2 +1,2 @@
 # tribute-page
-A responsive travel brand landing page built with HTML and CSS. Uses CSS Grid for the main layout and page sections, and Flexbox for navigation, cards, and components.
+A tribute page dedicated to Nikola Tesla, built with HTML and CSS. Features a biography, timeline of achievements, and a quote. Uses semantic HTML elements and an external stylesheet. Created as a web development assignment.
